@@ -1,290 +1,357 @@
 
-<!-- ===================================================== -->
-<!--                    PROFILE HEADER                     -->
-<!-- ===================================================== -->
+<!-- ====================================================== -->
+<!-- MRUGAJA CHURI | FINANCIAL RESEARCH PORTFOLIO            -->
+<!-- ====================================================== -->
 
-<h1 align="center">MRUGAJA CHURI</h1>
+<div align="center">
 
-<h3 align="center">
-  FINANCE & ECONOMIC RESEARCH | EQUITY VALUATION | FINANCIAL MODELLING
-</h3>
+# MRUGAJA CHURI
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&pause=1200&color=36BCF7&center=true&vCenter=true&width=850&lines=Financial+Research+%26+Investment+Analysis;Macroeconomic+Research+%26+Forecasting;Equity+Valuation+%26+Corporate+Finance;Transforming+Data+into+Investment+Insights" />
-</p>
+### FINANCIAL RESEARCH • ECONOMICS • VALUATION • ANALYTICS
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Financial%20Research-1F6FEB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Domain-Capital%20Markets-238636?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Approach-Data%20Driven-8957E5?style=for-the-badge"/>
-</p>
+**An Analytical Approach to Financial Markets and Economic Research**
+
+[PROFILE](#profile) · [RESEARCH](#research) · [PROJECTS](#projects) · [METHODOLOGY](#methodology) · [CONNECT](#connect)
 
 ---
 
-## 01 | PROFESSIONAL PROFILE
+</div>
 
-I am an Economics postgraduate currently pursuing **PGP Finance at Jio Institute**, with a strong interest in financial research, investment analysis, corporate valuation, and macroeconomic forecasting.
+## 01 — PROFILE
 
-My analytical interests lie in understanding the relationship between macroeconomic developments, financial markets, corporate fundamentals, and investment decisions.
+I am an Economics postgraduate currently pursuing **PGP Finance at Jio Institute**, with a research focus on financial markets, corporate fundamentals, macroeconomic developments and investment valuation.
 
-I work on research-oriented projects that combine financial modelling, econometric analysis, valuation frameworks, and data analytics to develop evidence-based financial insights.
+My work involves analysing the interaction between macroeconomic variables, corporate financial performance and capital markets through structured research, financial modelling and quantitative analysis.
 
-**Research Philosophy:** Financial analysis should go beyond reporting numbers. It should explain the underlying drivers, evaluate risks, test assumptions, and translate evidence into meaningful conclusions.
+I aim to approach financial research through three dimensions:
 
-### Core Research Interests
+| Dimension | Research Focus |
+|:---|:---|
+| Macroeconomic | Inflation, GDP, monetary policy, external sector |
+| Corporate | Financial statements, business fundamentals, valuation |
+| Markets | Equity research, capital markets, investment analysis |
 
-- Equity Research & Fundamental Analysis
-- Financial Statement Analysis & Corporate Valuation
-- DCF, WACC & Relative Valuation
-- Macroeconomic Research & Econometric Forecasting
-- Monetary Policy, Inflation & Interest Rates
-- Current Account Dynamics & External Sector Analysis
-- Mergers, Acquisitions & Transaction Economics
-- Financial Markets & Investment Research
+**Research objective:** Convert financial information into structured analysis, testable assumptions and evidence-based conclusions.
 
 ---
 
-## 02 | RESEARCH & ANALYTICAL CAPABILITIES
+## 02 — RESEARCH COVERAGE
 
-| Research Area | Analytical Frameworks |
-|---|---|
-| Equity Research | Business analysis, industry analysis, financial ratios, investment thesis |
-| Valuation | DCF, FCFF, FCFE, WACC, Trading Comparables |
-| Financial Modelling | Integrated forecasts, scenario analysis, sensitivity analysis |
-| Macroeconomics | CPI, GDP, CAD, exchange rates, monetary policy |
-| Econometrics | ARIMA, ARIMAX, ADF, ACF/PACF, regression analysis |
-| Corporate Finance | Capital structure, transaction analysis, M&A |
-| Risk Analysis | Scenario modelling, stress testing, assumption analysis |
-| Data Analytics | Python, Excel, statistical analysis, visualisation |
+<details open>
+<summary><b>Macroeconomic Research</b></summary>
 
----
+- Consumer Price Index and inflation forecasting
+- GDP growth and sectoral performance
+- Current Account Deficit and balance of payments
+- USD/INR exchange rate dynamics
+- Crude oil and commodity price transmission
+- Monetary policy and interest rate analysis
 
-## 03 | FEATURED RESEARCH & PROJECTS
+</details>
 
-### 01. FINANALYX | Financial Analysis & Valuation Platform
+<details>
+<summary><b>Equity Research & Valuation</b></summary>
 
-**Project Category:** Financial Technology | Financial Statement Analysis | Valuation
-
-A financial analysis platform designed to convert company financial statements into structured financial insights and valuation outputs.
-
-<p align="center">
-  <a href="https://finanalyx.vercel.app/">
-    <img src="./assets/finanalyx-dashboard.png" width="95%" alt="FinAnalyx Financial Dashboard"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://finanalyx.vercel.app/">
-    <img src="https://img.shields.io/badge/VIEW%20LIVE%20DASHBOARD-Visit%20Application-1F6FEB?style=for-the-badge"/>
-  </a>
-</p>
-
-**Analytical Modules**
-- Financial statement analysis
-- Profitability, liquidity and leverage ratios
-- Historical financial performance
+- Business and industry analysis
+- Historical financial statement analysis
+- Revenue, EBITDA and earnings projections
 - Discounted Cash Flow valuation
-- WACC and sensitivity analysis
-- Financial health assessment
+- FCFF and FCFE modelling
+- WACC and terminal value estimation
+- Trading comparables and valuation multiples
+- Investment thesis and risk assessment
 
-**Technology:** Python | FastAPI | Financial Modelling | Data Analytics
+</details>
 
----
+<details>
+<summary><b>Corporate Finance & Transactions</b></summary>
 
-### 02. MEESHO IPO | Equity Research & Valuation
-
-**Project Category:** Equity Research | IPO Analysis | Investment Valuation
-
-An independent research project evaluating Meesho's IPO through its business fundamentals, financial performance, industry positioning, and valuation.
-
-<p align="center">
-  <img src="./assets/meesho-equity-research.png" width="95%" alt="Meesho IPO Research Dashboard"/>
-</p>
-
-**Research Coverage**
-- Business model and revenue analysis
-- Industry structure and competitive positioning
-- Financial statement analysis
-- Historical growth and profitability
-- DCF valuation and relative valuation
-- Investment thesis and key risk factors
-
-**Analytical Framework:** Fundamental Analysis | DCF | Comparable Company Analysis | Financial Modelling
-
----
-
-### 03. TATA STEEL × APL APOLLO | Transaction Analysis
-
-**Project Category:** Corporate Finance | M&A | Transaction Economics
-
-An analytical study examining changes in the transaction structure and their implications for ownership, consideration, and transaction economics.
-
-<p align="center">
-  <img src="./assets/tata-steel-apollo-analysis.png" width="95%" alt="Tata Steel APL Apollo Transaction Analysis"/>
-</p>
-
-**Research Coverage**
-- Transaction structure comparison
-- Shareholding and ownership calculations
-- Cash consideration analysis
-- Financial implications of revised terms
-- Scenario-based transaction modelling
-- Assessment of transaction economics
-
-**Tools:** Microsoft Excel | Financial Modelling | Corporate Finance
-
----
-
-### 04. INDIA MACROECONOMIC RESEARCH | Forecasting Models
-
-**Project Category:** Macroeconomic Research | Econometrics | Forecasting
-
-A collection of research and forecasting models focused on India's macroeconomic outlook and external sector dynamics.
-
-<p align="center">
-  <img src="./assets/macro-research-dashboard.png" width="95%" alt="Macroeconomic Forecasting Dashboard"/>
-</p>
-
-**Research Modules**
-
-**Consumer Price Index (CPI) Forecasting**
-- Monthly and quarterly inflation projections
-- Food and non-food inflation analysis
-- Commodity-level price dynamics
-- RBI monetary policy projection alignment
+- Mergers and acquisitions
+- Transaction structure analysis
+- Capital structure
+- Shareholding and ownership analysis
+- Cash consideration and deal economics
 - Scenario and sensitivity analysis
 
-**Current Account Deficit (CAD) Modelling**
-- Goods and services trade balance
-- Primary and secondary income
-- CAD as a percentage of GDP
-- Crude oil price sensitivity
-- External sector risk scenarios
+</details>
 
-**GDP & Growth Analysis**
-- Quarterly GDP analysis
-- Sectoral growth contributions
-- Forecasting and scenario assessment
-- Annual and half-yearly projections
+<details>
+<summary><b>Econometrics & Quantitative Research</b></summary>
 
-**USD/INR Research**
-- Crude oil and exchange rate dynamics
-- Foreign investment flows
-- External sector pressures
-- Currency depreciation drivers
+- Time-series modelling
+- ARIMA / ARIMAX
+- Stationarity and ADF testing
+- ACF / PACF analysis
+- Regression analysis
+- Forecast evaluation and residual diagnostics
 
-**Methods & Tools:** Python | Excel | ARIMA | Regression | Time-Series Econometrics
+</details>
 
 ---
 
-## 04 | FINANCIAL MODELLING TOOLKIT
+## 03 — SELECTED RESEARCH & PROJECTS
 
-<p>
-<img src="https://img.shields.io/badge/DCF-1F6FEB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/WACC-238636?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FCFF%20%2F%20FCFE-8957E5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Comparable%20Valuation-DA7B16?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Scenario%20Analysis-0969DA?style=for-the-badge"/>
-</p>
+### PROJECT 01 | FINANALYX
+**Financial Statement Analysis & Valuation Platform**
 
-### Financial Analysis
-- Income Statement, Balance Sheet and Cash Flow Analysis
-- Financial Ratio Analysis
-- Revenue and Margin Forecasting
-- Working Capital Analysis
-- Capital Expenditure Forecasting
-- Cost of Capital Estimation
+An analytical platform for financial statement evaluation, company performance assessment and valuation.
 
-### Valuation
-- Discounted Cash Flow
-- Weighted Average Cost of Capital
-- Enterprise Value and Equity Value
-- Terminal Value
-- Trading Multiples
-- Sensitivity and Scenario Analysis
+**Research and analytical coverage**
 
----
+- Profitability, liquidity and leverage
+- Historical financial performance
+- Financial health assessment
+- DCF valuation and WACC
+- Sensitivity analysis
+- Financial performance visualisation
 
-## 05 | ECONOMETRICS & RESEARCH METHODS
-
-| Method | Application |
-|---|---|
-| ARIMA / ARIMAX | Economic and financial forecasting |
-| ADF Test | Stationarity testing |
-| ACF / PACF | Time-series identification |
-| Regression Analysis | Economic relationships |
-| Residual Diagnostics | Forecast validation |
-| Scenario Analysis | Macroeconomic risk assessment |
-| Sensitivity Analysis | Valuation and assumption testing |
-
----
-
-## 06 | TECHNOLOGY & ANALYTICAL TOOLS
-
-### Programming & Data Analytics
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
-</p>
-
-### Financial & Business Intelligence Tools
-
-<p>
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
-
-### Python Libraries
-
-`Pandas` `NumPy` `Matplotlib` `Statsmodels` `Scikit-learn`
-
----
-
-## 07 | RESEARCH & PROFESSIONAL DEVELOPMENT
-
-- Financial Econometrics
-- Investment Analysis & Portfolio Management
-- Derivatives & Risk Management
-- Mergers & Acquisitions
-- International Finance
-- Digital Transformation & AI for Strategy
-
----
-
-## 08 | GITHUB ANALYTICS
+**PROJECT INTERFACE**
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mrugaja-0702&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrugaja-0702&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="./assets/finanalyx-dashboard.png" width="100%" alt="FinAnalyx main dashboard"/>
+</p>
+
+<details>
+<summary><b>Explore additional interface screenshots</b></summary>
+
+<p align="center">
+  <img src="./assets/finanalyx-ratios.png" width="100%" alt="Financial ratios"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mrugaja-0702&theme=tokyonight&hide_border=true" width="70%"/>
+  <img src="./assets/finanalyx-valuation.png" width="100%" alt="Valuation module"/>
+</p>
+
+</details>
+
+**Technology:** Python · FastAPI · Financial Modelling · Data Analytics
+
+[OPEN LIVE APPLICATION](https://finanalyx.vercel.app/)
+
+---
+
+### PROJECT 02 | MEESHO IPO
+**Equity Research & Valuation**
+
+An independent research project examining the company's business fundamentals, financial performance, valuation and investment considerations.
+
+**Research coverage**
+
+- Business model and revenue drivers
+- Industry and competitive positioning
+- Historical financial performance
+- DCF valuation
+- Relative valuation
+- Investment risks and opportunities
+
+**PROJECT INTERFACE**
+
+<p align="center">
+  <img src="./assets/meesho-dashboard.png" width="100%" alt="Meesho equity research dashboard"/>
+</p>
+
+<details>
+<summary><b>Explore research exhibits</b></summary>
+
+<p align="center">
+  <img src="./assets/meesho-financials.png" width="100%" alt="Meesho financial analysis"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mrugaja-0702&theme=tokyo-night&hide_border=true" width="100%"/>
+  <img src="./assets/meesho-valuation.png" width="100%" alt="Meesho valuation analysis"/>
+</p>
+
+</details>
+
+**Framework:** Fundamental Analysis · DCF · Comparable Company Analysis
+
+[VIEW REPOSITORY](https://github.com/Mrugaja-0702/Meesho-IPO-Analysis)
+
+---
+
+### PROJECT 03 | TATA STEEL × APL APOLLO
+**Transaction Economics & Corporate Finance**
+
+An analytical assessment of transaction structure changes and their implications for ownership, consideration and deal economics.
+
+**Research coverage**
+
+- Transaction structure comparison
+- Ownership and shareholding calculations
+- Cash consideration
+- Financial implications
+- Scenario-based transaction modelling
+
+**PROJECT INTERFACE**
+
+<p align="center">
+  <img src="./assets/tata-apollo-dashboard.png" width="100%" alt="Transaction analysis dashboard"/>
+</p>
+
+<details>
+<summary><b>Explore transaction analysis</b></summary>
+
+<p align="center">
+  <img src="./assets/tata-apollo-comparison.png" width="100%" alt="Transaction comparison"/>
+</p>
+
+</details>
+
+**Framework:** Corporate Finance · M&A · Financial Modelling
+
+[VIEW REPOSITORY](https://github.com/Mrugaja-0702/Tata-Steel-APL-Apollo-Deal-Analysis-Model)
+
+---
+
+### PROJECT 04 | INDIA MACROECONOMIC RESEARCH
+**Inflation, GDP & External Sector Forecasting**
+
+A collection of macroeconomic research and forecasting models focused on India's economic outlook.
+
+**Research coverage**
+
+| Model | Analytical Focus |
+|:---|:---|
+| CPI | Monthly inflation and commodity dynamics |
+| GDP | Quarterly growth and sectoral contributions |
+| CAD | Trade balance and external sector |
+| USD/INR | Currency movements and external pressures |
+
+**PROJECT INTERFACE**
+
+<p align="center">
+  <img src="./assets/macro-dashboard.png" width="100%" alt="Macroeconomic research dashboard"/>
+</p>
+
+<details>
+<summary><b>Explore macroeconomic research exhibits</b></summary>
+
+<p align="center">
+  <img src="./assets/cpi-forecast.png" width="100%" alt="CPI forecast"/>
+</p>
+
+<p align="center">
+  <img src="./assets/gdp-analysis.png" width="100%" alt="GDP analysis"/>
+</p>
+
+<p align="center">
+  <img src="./assets/cad-analysis.png" width="100%" alt="CAD analysis"/>
+</p>
+
+</details>
+
+**Methods:** Econometrics · Time-Series Forecasting · Scenario Analysis
+
+---
+
+## 04 — FINANCIAL MODELLING FRAMEWORK
+
+<details>
+<summary><b>DCF & Corporate Valuation</b></summary>
+
+1. Historical financial analysis
+2. Revenue and operating assumption development
+3. Forecasting financial statements
+4. FCFF / FCFE calculation
+5. Cost of equity estimation
+6. WACC calculation
+7. Terminal value estimation
+8. Enterprise and equity valuation
+9. Sensitivity and scenario analysis
+
+</details>
+
+<details>
+<summary><b>Macroeconomic Forecasting</b></summary>
+
+1. Historical data collection
+2. Data consistency and frequency alignment
+3. Exploratory data analysis
+4. Stationarity testing
+5. Model identification
+6. Forecast generation
+7. Residual diagnostics
+8. Scenario construction
+9. Forecast validation
+
+</details>
+
+<details>
+<summary><b>Research Quality Framework</b></summary>
+
+Every research project should establish:
+
+- Data source and observation period
+- Historical performance
+- Key assumptions and justification
+- Base, upside and downside cases
+- Sensitivity to critical variables
+- Limitations and uncertainty
+- Evidence supporting conclusions
+
+</details>
+
+---
+
+## 05 — TECHNICAL CAPABILITIES
+
+| Category | Tools / Frameworks |
+|:---|:---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Econometrics | Statsmodels |
+| Visualisation | Matplotlib, Tableau, Power BI |
+| Financial Modelling | Microsoft Excel |
+| Application Development | FastAPI |
+| Research | Financial statements, annual reports, economic databases |
+| Version Control | Git, GitHub |
+
+---
+
+## 06 — RESEARCH INTERESTS
+
+- Indian equity markets and corporate earnings
+- IPO valuation and primary markets
+- RBI monetary policy and inflation
+- India's external sector and currency dynamics
+- Corporate restructuring and acquisitions
+- AI applications in financial research
+
+---
+
+## 07 — REPOSITORY NAVIGATION
+
+| Section | Explore |
+|:---|:---|
+| Financial Technology | [FinAnalyx](https://finanalyx.vercel.app/) |
+| Equity Research | [Meesho IPO Analysis](https://github.com/Mrugaja-0702/Meesho-IPO-Analysis) |
+| Corporate Finance | [Tata Steel × APL Apollo](https://github.com/Mrugaja-0702/Tata-Steel-APL-Apollo-Deal-Analysis-Model) |
+| All Repositories | [GitHub Portfolio](https://github.com/Mrugaja-0702?tab=repositories) |
+
+---
+
+## 08 — CONNECT
+
+Interested in connecting with professionals and researchers across financial markets, economics, corporate finance and data analytics.
+
+<p align="center">
+
+**GITHUB**
+
+[github.com/Mrugaja-0702](https://github.com/Mrugaja-0702)
+
+**LINKEDIN**
+
+[Connect professionally](https://www.linkedin.com/)
+
 </p>
 
 ---
 
-## 09 | CONNECT & COLLABORATE
+<div align="center">
 
-Interested in financial research, equity valuation, macroeconomic analysis, capital markets, and data-driven financial applications.
+**RESEARCH WITH RIGOUR. MODEL WITH DISCIPLINE. INTERPRET WITH PERSPECTIVE.**
 
-<p align="center">
-  <a href="https://github.com/Mrugaja-0702">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+*Economics · Finance · Research · Analytics*
 
-<p align="center">
-  <i>Research with rigour. Model with discipline. Interpret with perspective.</i>
-</p>
-
-<h3 align="center">FINANCE | ECONOMICS | RESEARCH | ANALYTICS</h3>
+</div>
