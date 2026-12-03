@@ -1,115 +1,112 @@
-# Hi, I'm Mrugaja Churi! 👋
+
+# Hey, I'm Mrugaja Churi! 👋
 
 ### Economics | Finance | Equity Research | Financial Analytics
 
-I am an Economics postgraduate with a keen interest in financial markets, corporate finance, investment research, and data-driven decision-making.
+I am an Economics postgraduate with a strong interest in financial markets, corporate finance, investment research, and data-driven decision-making.
 
-I enjoy exploring the intersection of **Economics, Finance, and Technology** to understand businesses, analyse financial performance, evaluate investment opportunities, and translate complex data into meaningful insights.
-
-My work focuses on combining financial concepts with analytical tools to build practical research projects, financial models, and data-driven applications.
+I enjoy working at the intersection of **Economics, Finance, and Technology**, using analytical tools and financial models to understand businesses, evaluate investment opportunities, and generate meaningful insights.
 
 ---
 
-## 🔍 Areas of Interest
+## 💡 Areas of Interest
 
-- **Equity Research & Valuation** – Company analysis, IPO research, DCF valuation, and relative valuation.
-- **Financial Modelling** – Financial statement analysis, forecasting, scenario analysis, and sensitivity analysis.
-- **Economic Research** – Macroeconomic indicators, inflation, monetary policy, and economic forecasting.
-- **Capital Markets** – Market trends, corporate developments, investment strategies, and financial instruments.
-- **Financial Data Analytics** – Using data and technology to derive actionable financial insights.
-- **FinTech & AI** – Exploring technology-driven solutions for financial analysis and decision-making.
+- 📊 Equity Research & Company Valuation
+- 💰 Financial Modelling & Investment Analysis
+- 📈 Macroeconomic Research & Forecasting
+- 🏦 Capital Markets & Corporate Finance
+- 🤖 FinTech, AI & Financial Analytics
+- 🔍 Mergers & Acquisitions
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. FinAnalyx – Financial Statement Analysis Platform
-An automated financial analysis platform that transforms company financial statements into meaningful insights.
 
-- Financial ratio analysis and financial health scoring.
-- Multi-year trend analysis and performance insights.
-- DCF valuation, WACC, and sensitivity analysis.
-- Equity research indicators and risk metrics.
-- Interactive dashboard with downloadable reports.
+An automated financial analysis platform designed to transform company financial statements into meaningful financial insights.
 
-**Tech:** Python, FastAPI, Financial Modelling, Data Analytics
+- Financial ratio analysis and financial health scoring
+- Multi-year financial performance analysis
+- DCF valuation, WACC and sensitivity analysis
+- Equity research indicators and risk metrics
+- Interactive financial dashboard
+
+**Technologies:** Python | FastAPI | Financial Modelling | Data Analytics
 
 🔗 [Live Application](https://finanalyx.vercel.app/) | [GitHub Repository](https://github.com/Mrugaja-0702/FinAnalyx)
 
 ### 2. Meesho IPO – Equity Research & Valuation
-An independent equity research project analysing Meesho's IPO, covering business fundamentals, financial performance, valuation, and investment considerations.
 
-- Financial statement and ratio analysis.
-- Discounted Cash Flow (DCF) valuation.
-- Relative valuation and industry analysis.
-- Investment thesis and risk assessment.
-- Interactive financial dashboard.
+An independent equity research project analysing Meesho's IPO, business fundamentals, financial performance and valuation.
 
-**Tools:** Python, Jupyter Notebook, Excel, Tableau
+- Financial statement and ratio analysis
+- Discounted Cash Flow (DCF) valuation
+- Relative valuation and industry analysis
+- Investment thesis and risk assessment
+- Financial dashboard
+
+**Tools:** Python | Excel | Jupyter Notebook | Tableau
 
 🔗 [GitHub Repository](https://github.com/Mrugaja-0702/Meesho-IPO-Analysis)
 
 ### 3. Tata Steel × APL Apollo – Deal Analysis
-A corporate finance research project analysing the changes in the Tata Steel–APL Apollo transaction structure.
 
-- Before-and-after transaction analysis.
-- Shareholding and stake calculations.
-- Cash consideration and financial implications.
-- Scenario-based financial modelling.
-- Assessment of changes in transaction economics.
+A corporate finance research project analysing changes in the Tata Steel–APL Apollo transaction structure.
 
-**Tools:** Microsoft Excel, Financial Modelling, Corporate Finance, M&A Analysis
+- Before-and-after transaction analysis
+- Shareholding and stake calculations
+- Cash consideration and financial implications
+- Scenario-based financial modelling
+- Assessment of transaction economics
+
+**Tools:** Microsoft Excel | Financial Modelling | Corporate Finance | M&A Analysis
 
 🔗 [GitHub Repository](https://github.com/Mrugaja-0702/Tata-Steel-APL-Apollo-Deal-Analysis-Model)
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Skills & Tools
 
-**Financial & Analytical Tools**
+### Finance & Economics
+`Equity Research` `DCF Valuation` `Financial Modelling` `Financial Statement Analysis` `Macroeconomics` `Investment Analysis` `Corporate Finance` `M&A`
 
-- Microsoft Excel
-- Financial Modelling
-- DCF Valuation
-- Equity Research
-- Financial Statement Analysis
-- Tableau
+### Programming & Analytics
+`Python` `Pandas` `NumPy` `Data Analysis` `Data Visualization` `FastAPI`
 
-**Programming & Data Analytics**
-
-- Python
-- Jupyter Notebook
-- FastAPI
-- Data Analysis and Visualisation
-
-**Research Domains**
-
-- Corporate Finance
-- Capital Markets
-- Macroeconomic Research
-- Investment Analysis
-- Mergers & Acquisitions
+### Tools
+`Microsoft Excel` `Jupyter Notebook` `Tableau` `Git` `GitHub`
 
 ---
 
-## 📚 What I'm Currently Exploring
+## 📚 Currently Learning
 
 - Advanced Financial Modelling and Valuation
-- Macroeconomic Forecasting and Econometrics
+- Financial Econometrics and Time-Series Forecasting
 - Equity Research and Capital Markets
 - Financial Data Analytics
 - AI Applications in Finance
 
 ---
 
-## 🤝 Let's Connect!
+## 📊 GitHub Statistics
 
-I am always interested in connecting with people working in finance, economics, research, analytics, and technology.
-
-If you share similar interests or would like to collaborate on a research or analytical project, feel free to connect!
-
-📌 **GitHub:** [Mrugaja-0702](https://github.com/Mrugaja-0702)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mrugaja-0702&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrugaja-0702&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
 ---
 
-*"Turning data into insights, and insights into better financial decisions."*
+## 🤝 Let's Connect
+
+I'm always interested in connecting with professionals and enthusiasts in finance, economics, research, analytics and technology.
+
+- 💻 **GitHub:** [Mrugaja-0702](https://github.com/Mrugaja-0702)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/)
+
+---
+
+<p align="center">
+  <i>"Turning data into insights, and insights into better financial decisions."</i>
+</p>
